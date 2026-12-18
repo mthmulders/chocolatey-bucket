@@ -4,7 +4,7 @@ $package = Split-Path $tools
 
 Install-ChocolateyZipPackage `
     -PackageName 'mcs' `
-    -Url 'https://github.com/mthmulders/mcs/releases/download/v0.11.4/mcs-0.11.4-windows-x86_64.zip' `
-    -Checksum '5364480fcc299c411e34aa1aa0ef2e60dbb8242c3d75cbf7c05e06a55b38654a' `
+    -Url 'https://github.com/mthmulders/mcs/releases/download/v0.11.5/mcs-0.11.5-windows-x86_64.zip' `
+    -Checksum 'f88030ed03b137f9f04a5ee38911f545429eca044faf0f233f652901ff5ed772' `
     -ChecksumType 'sha256' `
     -UnzipLocation $package
